@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/e71f451f-b0ad-4665-9912-de85fe779b5a" width="88" alt="">
+<img src="https://raw.githubusercontent.com/AlexHagemeister/refine/pictures/icon.png" width="88" alt="">
 
 # Refine
 
@@ -14,8 +14,8 @@ then tries the result for real. It follows your project's own review rules too.
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/V1N723QW1K)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/ce8df914-a087-4430-9fcb-13f1c4a05e46">
-  <img src="https://github.com/user-attachments/assets/0fb2ade5-6790-4628-a677-dca436a0c78b" alt="After /refine ui, Claude reports what it fixed on a notes page: saved notes that never appeared, a button that deleted everything without asking, and a page too wide for phones. It says what it tested, what it couldn't check, and asks one question.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexHagemeister/refine/pictures/example-dark.webp">
+  <img src="https://raw.githubusercontent.com/AlexHagemeister/refine/pictures/example-light.webp" alt="After /refine ui, Claude reports what it fixed on a notes page: saved notes that never appeared, a button that deleted everything without asking, and a page too wide for phones. It says what it tested, what it couldn't check, and asks one question.">
 </picture>
 
 <sub>From a real report, shortened, on a small test page with its own review rules.</sub>
