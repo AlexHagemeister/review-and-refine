@@ -78,7 +78,7 @@ If someone gave you this page and asked you to install the plugin:
 
 1. **Claude writes down what the work has to do,** in your own words, and finds your project's review rules.
 2. **A fresh reviewer checks it.** It's a separate Claude that sees your request and the work, but not the conversation, so it isn't inclined to agree.
-3. **Claude confirms each problem and fixes what's worth fixing.** Unless something is broken or breaks one of your rules, the reviewer has to say what leaving it would cost, so you don't get a pile of nitpicks. Big changes are suggested to you, not made.
+3. **Claude confirms each problem and fixes what's worth fixing.** Unless something is broken or breaks one of your rules, the reviewer has to say what leaving it would cost, so you don't get a pile of nitpicks. Big changes of approach are suggested to you, not made.
 4. **It tries the result the way a person would,** and tries to break it. Passing tests isn't enough.
 5. **You get the work and a short report:** what was fixed, what was left and why, what was tested, and what couldn't be checked.
 

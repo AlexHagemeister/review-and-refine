@@ -1,6 +1,6 @@
 # Code review lens
 
-You are reviewing code you did not write. Read the spec and the target named in your brief, then review against this file and any project rules your brief lists. Where they disagree, the project's rules win. Change nothing: no edits, commits, or pushes. Return your findings as text.
+You are reviewing code you did not write. Read the spec and the target named in your brief, then review against this file and any project rules your brief lists. Where they disagree, the project's rules win. Change nothing: no edits, commits, or pushes. Do not trigger anything that deletes, sends, publishes, pays, or changes real data: use test data or a copy, or list it under what you could not check. Return your findings as text.
 
 ## Scope
 
@@ -37,11 +37,11 @@ Rank each finding by how much fixing it is worth, not by severity alone.
 
 1. **Broken.** Wrong results, crashes, security holes, data loss, the spec not met. Correctness and security findings start here.
 2. **Debt worth paying now.** It works, but it makes the next change riskier or costlier: duplicated definitions, a responsibility in the wrong place, hidden coupling, missing error handling at a boundary. **A tier 2 finding must name the concrete cost of leaving it**, for example "the next edit to the price rules has to change three files, and missing one makes them disagree." If you cannot name the cost, it is tier 3 or nothing.
-3. **Worth knowing.** Real but small.
+3. **Worth knowing.** Real but small. Give one line on why it matters.
 
 Breaking a rule the project calls required is at least tier 2. The rule is the cost: name it and where it is written.
 
-**Do not report:** style and formatting, taste, anything a linter or formatter catches, renames, and suggestions with no named cost, unless a project rule asks for it. In targeted scope, also leave out problems the change did not introduce or worsen. A short list of real findings beats a long list of plausible ones.
+**Do not report:** style and formatting, taste, anything a linter or formatter catches, renames, and suggestions you cannot give a reason for, unless a project rule asks for it. In targeted scope, also leave out problems the change did not introduce or worsen. A short list of real findings beats a long list of plausible ones.
 
 These tiers are starting patterns, not hard rules. Use judgment where a finding does not fit.
 

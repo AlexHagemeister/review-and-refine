@@ -14,7 +14,7 @@ Verification is watching the change work where a user meets it, and capturing wh
 | GUI or web page | pixels | drive it in a browser (see ui.md for which one), screenshot |
 | Library | the public interface | call it the way an outside user would, through the package's exports |
 | Prompt, skill, or agent config | the agent | run the agent on a case, capture what it did |
-| CI workflow | the CI run | trigger it, read the run |
+| CI workflow | the CI run | trigger it and read the run, if that takes no push; otherwise list it as not checked |
 
 An internal function is not a surface: follow its caller out to one of these. If the change has nothing to run (docs only, types only), say so in one line, and verify by reading what it changes.
 

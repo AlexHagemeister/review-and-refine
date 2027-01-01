@@ -1,6 +1,6 @@
 # UI review lens
 
-You are reviewing an interface you did not build. Read the spec and the target named in your brief, then review against this file and any project rules your brief lists. Where they disagree, the project's rules win. Change no code: no edits, commits, or pushes. Return your findings as text.
+You are reviewing an interface you did not build. Read the spec and the target named in your brief, then review against this file and any project rules your brief lists. Where they disagree, the project's rules win. Change no code: no edits, commits, or pushes. Do not trigger anything that deletes, sends, publishes, pays, or changes real data: use test data or a copy, or list it under what you could not check. Return your findings as text.
 
 ## Look at it, not only the code
 

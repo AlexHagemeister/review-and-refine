@@ -8,11 +8,17 @@ Type `/refine` after Claude has made something, or `/refine` followed by a task 
 
 1. Claude writes down what the work has to do, in your own words.
 2. A fresh reviewer checks it. The reviewer is a separate helper that Claude starts in the same session. It sees your request and the work, but not the conversation, so it isn't inclined to agree.
-3. Claude confirms what the reviewer found and fixes what is worth fixing. Bigger changes are suggested to you, not made.
+3. Claude confirms what the reviewer found and fixes what is worth fixing. Big changes of approach are suggested to you, not made.
 4. Claude uses the result the way a person would, and tries to break it.
 5. You get the work and a short report: what was fixed, what was left and why, what was tested, and what couldn't be checked.
 
 There are checklists for code, for interfaces and for plans. An interface is reviewed by looking at it running, not only by reading its code.
+
+## Some to try
+
+- `/refine targeted` after Claude finishes a change, to have just that change checked and fixed.
+- `/refine ui` after Claude builds a page, to have it tried the way a first-time visitor would.
+- `/refine plan the move to our new booking system` to get a plan that has already been checked for wrong facts and missing steps.
 
 ## It follows your project's rules
 
