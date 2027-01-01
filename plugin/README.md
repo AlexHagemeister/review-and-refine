@@ -45,6 +45,6 @@ One skill, made of written instructions for Claude: the steps, three review chec
 
 - If `/refine` isn't there, start a new session.
 - If something else is also called `refine`, type `/review-and-refine:refine` to get this one.
-- For anything else, [open an issue](https://github.com/AlexHagemeister/review-and-refine/issues) and say what you typed and what happened.
+- For anything else, open an issue in the plugin's GitHub repository (AlexHagemeister/review-and-refine) and say what you typed and what happened.
 
-MIT license. Made by [Alex Hagemeister](https://alexhagemeister.dev).
+MIT license. Made by Alex Hagemeister.
