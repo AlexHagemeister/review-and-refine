@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "review-and-refine",
-      "source": "./plugin",
+      "source": "./review-and-refine",
       "description": "Claude reviews, fixes and tests its own work before showing it to you. Fresh reviewers check code, interfaces and plans, and follow your project's own review rules too.",
       "homepage": "https://github.com/AlexHagemeister/review-and-refine",
       "repository": "https://github.com/AlexHagemeister/review-and-refine",

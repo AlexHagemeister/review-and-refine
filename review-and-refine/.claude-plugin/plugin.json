@@ -1,11 +1,10 @@
 {
   "name": "review-and-refine",
   "displayName": "Review and Refine",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Claude reviews, fixes and tests its own work before showing it to you. Fresh reviewers check code, interfaces and plans, and follow your project's own review rules too.",
   "author": {
-    "name": "Alex Hagemeister",
-    "url": "https://alexhagemeister.dev"
+    "name": "Alex Hagemeister"
   },
   "license": "MIT",
   "keywords": [

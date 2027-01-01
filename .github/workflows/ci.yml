@@ -26,7 +26,7 @@ jobs:
       - name: Check the plugin
         run: |
           claude plugin validate .
-          claude plugin validate ./plugin --profile directory --strict
+          claude plugin validate ./review-and-refine --profile directory --strict
 
       - name: Install it the way a person would
         run: |
