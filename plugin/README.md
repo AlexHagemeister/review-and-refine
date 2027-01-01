@@ -1,4 +1,4 @@
-# Refine
+# Review and Refine
 
 Claude reviews, fixes and tests its own work before it shows you. You see something ready for your judgment, not a first draft.
 
@@ -22,7 +22,7 @@ There are checklists for code, for interfaces and for plans. An interface is rev
 
 ## It follows your project's rules
 
-Refine works on its own. If your project already says what a good review covers, in a contributing guide, a review checklist, a style guide or its instructions for agents, Refine follows that too, and your rules win when the two disagree. If you have nowhere to keep such rules, put them in a file named `REFINE.md` at the top of your project. A part of a project can have its own.
+Review and Refine works on its own. If your project already says what a good review covers, in a contributing guide, a review checklist, a style guide or its instructions for agents, Refine follows that too, and your rules win when the two disagree. If you have nowhere to keep such rules, put them in a file named `REFINE.md` at the top of your project. A part of a project can have its own.
 
 Your rules can add checks or switch some off. They don't let it commit, publish, or change more than the level you chose below. And they don't replace trying the result, unless a rule says something must not be run.
 
@@ -33,7 +33,7 @@ Your rules can add checks or switch some off. They don't let it commit, publish,
 - `/refine full` covers and fixes the whole project or plan, in depth.
 - Add `code`, `ui` or `plan` to choose the checklist yourself.
 
-Claude may also run Refine, or offer to, after bigger work. It then fixes only what it just made. If you'd rather it waited to be asked, say so in your instructions to Claude.
+Claude may also run it, or offer to, after bigger work. It then fixes only what it just made. If you'd rather it waited to be asked, say so in your instructions to Claude.
 
 Each reviewer is more work for Claude, so a refined result takes longer and uses more of your plan than a first draft.
 
@@ -44,7 +44,7 @@ One skill, made of written instructions for Claude: the steps, three review chec
 ## If something isn't working
 
 - If `/refine` isn't there, start a new session.
-- If something else is also called `refine`, type `/refine:refine` to get this one.
-- For anything else, [open an issue](https://github.com/AlexHagemeister/refine/issues) and say what you typed and what happened.
+- If something else is also called `refine`, type `/review-and-refine:refine` to get this one.
+- For anything else, [open an issue](https://github.com/AlexHagemeister/review-and-refine/issues) and say what you typed and what happened.
 
 MIT license. Made by [Alex Hagemeister](https://alexhagemeister.dev).

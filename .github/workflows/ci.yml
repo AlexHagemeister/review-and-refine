@@ -31,5 +31,5 @@ jobs:
       - name: Install it the way a person would
         run: |
           claude plugin marketplace add ./
-          claude plugin install refine@refine
-          claude plugin list | grep -q 'refine@refine'
+          claude plugin install review-and-refine@review-and-refine
+          claude plugin list | grep -q 'review-and-refine@review-and-refine'
