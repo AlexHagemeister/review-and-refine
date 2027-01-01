@@ -22,7 +22,7 @@ There are checklists for code, for interfaces and for plans. An interface is rev
 
 ## It follows your project's rules
 
-Review and Refine works on its own. If your project already says what a good review covers, in a contributing guide, a review checklist, a style guide or its instructions for agents, Refine follows that too, and your rules win when the two disagree. If you have nowhere to keep such rules, put them in a file named `REFINE.md` at the top of your project. A part of a project can have its own.
+Review and Refine works on its own. If your project already says what a good review covers, in a contributing guide, a review checklist, a style guide or its instructions for agents, it follows that too, and your rules win when the two disagree. If you have nowhere to keep such rules, put them in a file named `REFINE.md` at the top of your project. A part of a project can have its own.
 
 Your rules can add checks or switch some off. They don't let it commit, publish, or change more than the level you chose below. And they don't replace trying the result, unless a rule says something must not be run.
 
@@ -39,7 +39,7 @@ Each reviewer is more work for Claude, so a refined result takes longer and uses
 
 ## What's in it
 
-One skill, made of written instructions for Claude: the steps, three review checklists, and a guide to testing. It has no code of its own and adds no connections to other services. Claude uses the tools and permissions you already gave it, and the plugin adds one: reading its own files without asking.
+One skill, made of written instructions for Claude: the steps, three review checklists, and a guide to testing. It has no code of its own and adds no connections to other services. Claude uses the tools and permissions you already gave it, and the plugin adds none.
 
 ## If something isn't working
 

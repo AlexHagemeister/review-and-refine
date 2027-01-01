@@ -82,7 +82,7 @@ If someone gave you this page and asked you to install the plugin:
 4. **It tries the result the way a person would,** and tries to break it. Passing tests isn't enough.
 5. **You get the work and a short report:** what was fixed, what was left and why, what was tested, and what couldn't be checked.
 
-There's a checklist for [code](plugin/skills/refine/code.md), one for [interfaces](plugin/skills/refine/ui.md) and one for [plans](plugin/skills/refine/plan.md). Interfaces are reviewed by using them while they run, not only by reading their code.
+There's a checklist for [code](plugin/skills/refine/SKILL.md#code-lens), one for [interfaces](plugin/skills/refine/SKILL.md#ui-lens) and one for [plans](plugin/skills/refine/SKILL.md#plan-lens). Interfaces are reviewed by using them while they run, not only by reading their code.
 
 ## It follows your project's rules
 
@@ -125,7 +125,7 @@ It takes longer than a first draft and uses more of your Claude plan, because ea
 
 ## What's in it
 
-Instructions for Claude, in [five text files](plugin/skills/refine): the steps, three checklists, and a guide to testing. It has no code of its own and adds no connections to other services. Claude uses the tools and permissions you already gave it, and the plugin adds one: reading its own five files without asking.
+Instructions for Claude, in [one text file](plugin/skills/refine/SKILL.md): the steps, three checklists, and a guide to testing. It has no code of its own and adds no connections to other services. Claude uses the tools and permissions you already gave it, and the plugin adds none.
 
 ## Support
 
